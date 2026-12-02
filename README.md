@@ -239,7 +239,9 @@ pytest tests/test_alignment.py -q
 pytest tests/test_metrics.py -q
 ```
 
-The suite covers added/removed/moved, evidence files, DB persistence, embedding and IoU gates, configurable move threshold, synthetic homography recovery, lighting robustness, NL intents, object memory, and the 22-pair benchmark gates.
+The suite covers added/removed/moved, evidence files, DB persistence, embedding and IoU gates, configurable move threshold, synthetic homography recovery, lighting robustness, real ONNX YOLO11/DINOv2/ByteTrack smoke tests, NL intents, object memory, and the 22-pair benchmark gates.
+
+GitHub Actions runs the same suite on Python 3.10 and 3.12 using the ONNX-only runtime in [`requirements-ci.txt`](requirements-ci.txt), then enforces the benchmark gates and uploads `docs/metrics.md`.
 
 ## Configuration
 
