@@ -1,0 +1,10 @@
+* text=auto eol=lf
+
+*.onnx binary
+*.jpg binary
+*.jpeg binary
+*.png binary
+*.db binary
+
+Makefile text eol=lf
+*.sh text eol=lf
