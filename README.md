@@ -38,7 +38,7 @@ webcam ──► YOLO11 ──► ByteTrack ──► SAM 2 ──► DINOv2
 Python 3.10–3.12 is recommended.
 
 ```bash
-git clone https://github.com/<your-user>/echoframe.git
+git clone https://github.com/ajaybe-ops/echoframe.git
 cd echoframe
 python -m venv .venv
 # Windows: .venv\Scripts\activate
