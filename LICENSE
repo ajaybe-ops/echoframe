@@ -19,7 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
-Pretrained model weights bundled in models/ remain under their original
-licenses: Ultralytics YOLO11 (AGPL-3.0), Meta DINOv2 (Apache-2.0), and Meta
-SAM 2 (Apache-2.0). They are used here as unmodified pretrained artifacts.
