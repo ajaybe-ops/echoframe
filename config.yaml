@@ -1,0 +1,72 @@
+# ECHOFRAME configuration. All thresholds used by the diff engine live here.
+paths:
+  data_dir: data
+  snapshots_dir: data/snapshots
+  masks_dir: data/masks
+  evidence_dir: data/evidence
+  db_path: data/echoframe.db
+  reference_frame: null          # optional image used as a fixed homography reference
+
+capture:
+  index: 0
+  width: 1280
+  height: 720
+  warmup_frames: 5
+
+detector:
+  model: yolo11n.pt
+  backend: auto                  # auto | ultralytics | onnx
+  onnx_model: models/yolo11n.onnx
+  confidence: 0.25
+  iou: 0.5
+  device: null                   # null = auto (CUDA if available, else CPU)
+  allowed_labels: null           # null = every COCO class
+
+segmentation:
+  model: sam2_b.pt
+  enabled: true
+  allow_bbox_fallback: true      # keep the pipeline usable while SAM 2 weights download
+
+embedder:
+  backend: auto                  # auto | dinov2 | onnx | classical
+  model: vit_small_patch14_dinov2.lvd142m
+  onnx_model: models/dinov2-small.onnx
+  image_size: 224
+
+tracker:
+  enabled: true
+  track_activation_threshold: 0.25
+  lost_track_buffer: 30
+  minimum_matching_threshold: 0.8
+  frame_rate: 30
+
+alignment:
+  max_features: 4000
+  ratio_test: 0.75
+  ransac_threshold: 5.0
+  min_inliers: 12
+  use_clahe: true
+  allow_identity_fallback: true
+
+diff:
+  iou_threshold: 0.30
+  embedding_threshold: 0.85
+  move_threshold_px: 25.0
+  min_confidence: 0.25
+  duplicate_iou: 0.90
+  # Optional second pass for large moves. Off by default because the primary
+  # contract requires both the IoU and embedding gates to pass.
+  allow_track_continuity: false
+  continuity_embedding_threshold: 0.92
+  continuity_max_distance_scene: 0.35
+
+evidence:
+  jpeg_quality: 90
+  draw_masks: false
+
+api:
+  host: 0.0.0.0
+  port: 8000
+
+query:
+  default_window_minutes: 60

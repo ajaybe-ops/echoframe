@@ -1,0 +1,16 @@
+# CI / ONNX-only runtime: no PyTorch, Ultralytics or timm needed.
+# ECHOFRAME automatically uses models/yolo11n.onnx and models/dinov2-small.onnx.
+numpy>=1.26,<3
+opencv-python-headless>=4.9
+scipy>=1.11
+pyyaml>=6.0
+fastapi>=0.110
+uvicorn[standard]>=0.29
+streamlit>=1.36
+pillow>=10.0
+requests>=2.31
+python-multipart>=0.0.9
+onnxruntime>=1.18
+supervision>=0.21,<0.26
+pytest>=8.0
+httpx>=0.27

@@ -1,0 +1,43 @@
+{
+  "added": [
+    {
+      "label": "bottle",
+      "bbox": [
+        764.15,
+        388.6,
+        836.13,
+        553.25
+      ],
+      "scene_xy": [
+        0.83348,
+        0.73582
+      ]
+    }
+  ],
+  "removed": [
+    {
+      "label": "banana",
+      "bbox": [
+        222.38,
+        139.55,
+        446.28,
+        297.12
+      ],
+      "scene_xy": [
+        0.34826,
+        0.34115
+      ]
+    }
+  ],
+  "moved": [],
+  "unchanged": [
+    "bowl",
+    "cup",
+    "vase"
+  ],
+  "pair": "pair_17",
+  "lighting": {
+    "a": "dark/cool",
+    "b": "dark/cool"
+  }
+}

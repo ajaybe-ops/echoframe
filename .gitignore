@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+
+# Runtime data
+data/echoframe.db
+data/echoframe.db-wal
+data/echoframe.db-shm
+data/snapshots/
+data/evidence/
+data/masks/
+data/demo_summary.json
+data/test_pairs/
+data/raw/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Logs and scratch
+*.log
+scratch_*.py
+scratch_*.jpg

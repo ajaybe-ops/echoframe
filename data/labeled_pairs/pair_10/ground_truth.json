@@ -1,0 +1,16 @@
+{
+  "added": [],
+  "removed": [],
+  "moved": [],
+  "unchanged": [
+    "banana",
+    "bowl",
+    "cup",
+    "vase"
+  ],
+  "pair": "pair_10",
+  "lighting": {
+    "a": "normal/cool",
+    "b": "normal/cool"
+  }
+}

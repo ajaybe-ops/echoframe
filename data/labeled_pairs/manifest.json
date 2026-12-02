@@ -1,0 +1,498 @@
+{
+  "created": "2026-12-02T07:10:51+00:00",
+  "seed": 7,
+  "pairs": 22,
+  "detector": "onnx",
+  "embedder": "dinov2_vits14_onnx",
+  "frame": [
+    960,
+    640
+  ],
+  "pairs_detail": [
+    {
+      "pair": "pair_00",
+      "meta": {
+        "pair": "pair_00",
+        "width": 960,
+        "height": 640,
+        "attempt": 9,
+        "lighting_a": "dark/cool",
+        "lighting_b": "normal/cool",
+        "changes": 2,
+        "objects_a": 4,
+        "objects_b": 4,
+        "detector": "onnx",
+        "embedder": "dinov2_vits14_onnx"
+      },
+      "gt_counts": {
+        "added": 1,
+        "removed": 1,
+        "moved": 0,
+        "unchanged": 3
+      }
+    },
+    {
+      "pair": "pair_01",
+      "meta": {
+        "pair": "pair_01",
+        "width": 960,
+        "height": 640,
+        "attempt": 3,
+        "lighting_a": "dark/cool",
+        "lighting_b": "normal/cool",
+        "changes": 2,
+        "objects_a": 4,
+        "objects_b": 3,
+        "detector": "onnx",
+        "embedder": "dinov2_vits14_onnx"
+      },
+      "gt_counts": {
+        "added": 0,
+        "removed": 1,
+        "moved": 1,
+        "unchanged": 2
+      }
+    },
+    {
+      "pair": "pair_02",
+      "meta": {
+        "pair": "pair_02",
+        "width": 960,
+        "height": 640,
+        "attempt": 0,
+        "lighting_a": "normal/cool",
+        "lighting_b": "dark/cool",
+        "changes": 3,
+        "objects_a": 4,
+        "objects_b": 4,
+        "detector": "onnx",
+        "embedder": "dinov2_vits14_onnx"
+      },
+      "gt_counts": {
+        "added": 1,
+        "removed": 1,
+        "moved": 1,
+        "unchanged": 2
+      }
+    },
+    {
+      "pair": "pair_03",
+      "meta": {
+        "pair": "pair_03",
+        "width": 960,
+        "height": 640,
+        "attempt": 7,
+        "lighting_a": "normal/cool",
+        "lighting_b": "dark/cool",
+        "changes": 3,
+        "objects_a": 4,
+        "objects_b": 4,
+        "detector": "onnx",
+        "embedder": "dinov2_vits14_onnx"
+      },
+      "gt_counts": {
+        "added": 1,
+        "removed": 1,
+        "moved": 1,
+        "unchanged": 2
+      }
+    },
+    {
+      "pair": "pair_04",
+      "meta": {
+        "pair": "pair_04",
+        "width": 960,
+        "height": 640,
+        "attempt": 0,
+        "lighting_a": "dark/cool",
+        "lighting_b": "normal/cool",
+        "changes": 2,
+        "objects_a": 4,
+        "objects_b": 5,
+        "detector": "onnx",
+        "embedder": "dinov2_vits14_onnx"
+      },
+      "gt_counts": {
+        "added": 1,
+        "removed": 0,
+        "moved": 1,
+        "unchanged": 3
+      }
+    },
+    {
+      "pair": "pair_05",
+      "meta": {
+        "pair": "pair_05",
+        "width": 960,
+        "height": 640,
+        "attempt": 2,
+        "lighting_a": "normal/cool",
+        "lighting_b": "normal/cool",
+        "changes": 3,
+        "objects_a": 4,
+        "objects_b": 4,
+        "detector": "onnx",
+        "embedder": "dinov2_vits14_onnx"
+      },
+      "gt_counts": {
+        "added": 1,
+        "removed": 1,
+        "moved": 1,
+        "unchanged": 2
+      }
+    },
+    {
+      "pair": "pair_06",
+      "meta": {
+        "pair": "pair_06",
+        "width": 960,
+        "height": 640,
+        "attempt": 1,
+        "lighting_a": "normal/cool",
+        "lighting_b": "normal/cool",
+        "changes": 2,
+        "objects_a": 4,
+        "objects_b": 4,
+        "detector": "onnx",
+        "embedder": "dinov2_vits14_onnx"
+      },
+      "gt_counts": {
+        "added": 1,
+        "removed": 1,
+        "moved": 0,
+        "unchanged": 3
+      }
+    },
+    {
+      "pair": "pair_07",
+      "meta": {
+        "pair": "pair_07",
+        "width": 960,
+        "height": 640,
+        "attempt": 11,
+        "lighting_a": "normal/cool",
+        "lighting_b": "dark/cool",
+        "changes": 2,
+        "objects_a": 4,
+        "objects_b": 3,
+        "detector": "onnx",
+        "embedder": "dinov2_vits14_onnx"
+      },
+      "gt_counts": {
+        "added": 0,
+        "removed": 1,
+        "moved": 1,
+        "unchanged": 2
+      }
+    },
+    {
+      "pair": "pair_08",
+      "meta": {
+        "pair": "pair_08",
+        "width": 960,
+        "height": 640,
+        "attempt": 0,
+        "lighting_a": "dark/cool",
+        "lighting_b": "dark/cool",
+        "changes": 1,
+        "objects_a": 4,
+        "objects_b": 3,
+        "detector": "onnx",
+        "embedder": "dinov2_vits14_onnx"
+      },
+      "gt_counts": {
+        "added": 0,
+        "removed": 1,
+        "moved": 0,
+        "unchanged": 3
+      }
+    },
+    {
+      "pair": "pair_09",
+      "meta": {
+        "pair": "pair_09",
+        "width": 960,
+        "height": 640,
+        "attempt": 7,
+        "lighting_a": "dark/cool",
+        "lighting_b": "normal/cool",
+        "changes": 2,
+        "objects_a": 4,
+        "objects_b": 3,
+        "detector": "onnx",
+        "embedder": "dinov2_vits14_onnx"
+      },
+      "gt_counts": {
+        "added": 0,
+        "removed": 1,
+        "moved": 1,
+        "unchanged": 2
+      }
+    },
+    {
+      "pair": "pair_10",
+      "meta": {
+        "pair": "pair_10",
+        "width": 960,
+        "height": 640,
+        "attempt": 1,
+        "lighting_a": "normal/cool",
+        "lighting_b": "normal/cool",
+        "changes": 0,
+        "objects_a": 4,
+        "objects_b": 4,
+        "detector": "onnx",
+        "embedder": "dinov2_vits14_onnx"
+      },
+      "gt_counts": {
+        "added": 0,
+        "removed": 0,
+        "moved": 0,
+        "unchanged": 4
+      }
+    },
+    {
+      "pair": "pair_11",
+      "meta": {
+        "pair": "pair_11",
+        "width": 960,
+        "height": 640,
+        "attempt": 0,
+        "lighting_a": "dark/cool",
+        "lighting_b": "dark/cool",
+        "changes": 2,
+        "objects_a": 4,
+        "objects_b": 3,
+        "detector": "onnx",
+        "embedder": "dinov2_vits14_onnx"
+      },
+      "gt_counts": {
+        "added": 0,
+        "removed": 1,
+        "moved": 1,
+        "unchanged": 2
+      }
+    },
+    {
+      "pair": "pair_12",
+      "meta": {
+        "pair": "pair_12",
+        "width": 960,
+        "height": 640,
+        "attempt": 5,
+        "lighting_a": "dark/cool",
+        "lighting_b": "normal/cool",
+        "changes": 2,
+        "objects_a": 4,
+        "objects_b": 3,
+        "detector": "onnx",
+        "embedder": "dinov2_vits14_onnx"
+      },
+      "gt_counts": {
+        "added": 0,
+        "removed": 1,
+        "moved": 1,
+        "unchanged": 2
+      }
+    },
+    {
+      "pair": "pair_13",
+      "meta": {
+        "pair": "pair_13",
+        "width": 960,
+        "height": 640,
+        "attempt": 0,
+        "lighting_a": "dark/cool",
+        "lighting_b": "dark/cool",
+        "changes": 3,
+        "objects_a": 4,
+        "objects_b": 4,
+        "detector": "onnx",
+        "embedder": "dinov2_vits14_onnx"
+      },
+      "gt_counts": {
+        "added": 1,
+        "removed": 1,
+        "moved": 1,
+        "unchanged": 2
+      }
+    },
+    {
+      "pair": "pair_14",
+      "meta": {
+        "pair": "pair_14",
+        "width": 960,
+        "height": 640,
+        "attempt": 7,
+        "lighting_a": "normal/cool",
+        "lighting_b": "dark/cool",
+        "changes": 2,
+        "objects_a": 4,
+        "objects_b": 5,
+        "detector": "onnx",
+        "embedder": "dinov2_vits14_onnx"
+      },
+      "gt_counts": {
+        "added": 1,
+        "removed": 0,
+        "moved": 1,
+        "unchanged": 3
+      }
+    },
+    {
+      "pair": "pair_15",
+      "meta": {
+        "pair": "pair_15",
+        "width": 960,
+        "height": 640,
+        "attempt": 1,
+        "lighting_a": "dark/cool",
+        "lighting_b": "normal/cool",
+        "changes": 2,
+        "objects_a": 4,
+        "objects_b": 4,
+        "detector": "onnx",
+        "embedder": "dinov2_vits14_onnx"
+      },
+      "gt_counts": {
+        "added": 1,
+        "removed": 1,
+        "moved": 0,
+        "unchanged": 3
+      }
+    },
+    {
+      "pair": "pair_16",
+      "meta": {
+        "pair": "pair_16",
+        "width": 960,
+        "height": 640,
+        "attempt": 3,
+        "lighting_a": "dark/cool",
+        "lighting_b": "normal/cool",
+        "changes": 2,
+        "objects_a": 4,
+        "objects_b": 3,
+        "detector": "onnx",
+        "embedder": "dinov2_vits14_onnx"
+      },
+      "gt_counts": {
+        "added": 0,
+        "removed": 1,
+        "moved": 1,
+        "unchanged": 2
+      }
+    },
+    {
+      "pair": "pair_17",
+      "meta": {
+        "pair": "pair_17",
+        "width": 960,
+        "height": 640,
+        "attempt": 1,
+        "lighting_a": "dark/cool",
+        "lighting_b": "dark/cool",
+        "changes": 2,
+        "objects_a": 4,
+        "objects_b": 4,
+        "detector": "onnx",
+        "embedder": "dinov2_vits14_onnx"
+      },
+      "gt_counts": {
+        "added": 1,
+        "removed": 1,
+        "moved": 0,
+        "unchanged": 3
+      }
+    },
+    {
+      "pair": "pair_18",
+      "meta": {
+        "pair": "pair_18",
+        "width": 960,
+        "height": 640,
+        "attempt": 4,
+        "lighting_a": "normal/cool",
+        "lighting_b": "normal/cool",
+        "changes": 1,
+        "objects_a": 4,
+        "objects_b": 3,
+        "detector": "onnx",
+        "embedder": "dinov2_vits14_onnx"
+      },
+      "gt_counts": {
+        "added": 0,
+        "removed": 1,
+        "moved": 0,
+        "unchanged": 3
+      }
+    },
+    {
+      "pair": "pair_19",
+      "meta": {
+        "pair": "pair_19",
+        "width": 960,
+        "height": 640,
+        "attempt": 2,
+        "lighting_a": "dark/cool",
+        "lighting_b": "dark/cool",
+        "changes": 2,
+        "objects_a": 4,
+        "objects_b": 5,
+        "detector": "onnx",
+        "embedder": "dinov2_vits14_onnx"
+      },
+      "gt_counts": {
+        "added": 1,
+        "removed": 0,
+        "moved": 1,
+        "unchanged": 3
+      }
+    },
+    {
+      "pair": "pair_20",
+      "meta": {
+        "pair": "pair_20",
+        "width": 960,
+        "height": 640,
+        "attempt": 5,
+        "lighting_a": "normal/cool",
+        "lighting_b": "normal/cool",
+        "changes": 2,
+        "objects_a": 4,
+        "objects_b": 3,
+        "detector": "onnx",
+        "embedder": "dinov2_vits14_onnx"
+      },
+      "gt_counts": {
+        "added": 0,
+        "removed": 1,
+        "moved": 1,
+        "unchanged": 2
+      }
+    },
+    {
+      "pair": "pair_21",
+      "meta": {
+        "pair": "pair_21",
+        "width": 960,
+        "height": 640,
+        "attempt": 4,
+        "lighting_a": "dark/cool",
+        "lighting_b": "normal/cool",
+        "changes": 0,
+        "objects_a": 4,
+        "objects_b": 4,
+        "detector": "onnx",
+        "embedder": "dinov2_vits14_onnx"
+      },
+      "gt_counts": {
+        "added": 0,
+        "removed": 0,
+        "moved": 0,
+        "unchanged": 4
+      }
+    }
+  ],
+  "command": "python scripts/generate_labeled_pairs.py --pairs 22 --seed 7"
+}

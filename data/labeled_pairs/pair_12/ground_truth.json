@@ -1,0 +1,46 @@
+{
+  "added": [],
+  "removed": [
+    {
+      "label": "bottle",
+      "bbox": [
+        813.32,
+        215.58,
+        903.72,
+        422.03
+      ],
+      "scene_xy": [
+        0.89429,
+        0.49813
+      ]
+    }
+  ],
+  "moved": [
+    {
+      "label": "bowl",
+      "from_bbox": [
+        309.52,
+        198.94,
+        543.14,
+        394.54
+      ],
+      "to_bbox": [
+        344.63,
+        166.29,
+        579.57,
+        363.0
+      ],
+      "distance_px": 48.06,
+      "direction": "up-right"
+    }
+  ],
+  "unchanged": [
+    "banana",
+    "vase"
+  ],
+  "pair": "pair_12",
+  "lighting": {
+    "a": "dark/cool",
+    "b": "normal/cool"
+  }
+}
