@@ -1,7 +1,7 @@
 # ECHOFRAME metrics
 
-Generated: 2026-12-02T07:13:13+00:00  
-Dataset: `data\labeled_pairs` (22 labeled pairs, 42 ground-truth changes, 57 unchanged-object negatives, 12 pairs with a lighting-tag change)  
+Generated: 2026-12-02T07:17:34+00:00  
+Dataset: `data/labeled_pairs` (22 labeled pairs, 42 ground-truth changes, 57 unchanged-object negatives, 12 pairs with a lighting-tag change)  
 Perception artifacts: **onnx** boxes + **dinov2_vits14_onnx** embeddings, pinned per pair  
 Command: `make eval` (equivalently `pytest tests/test_metrics.py -q`)
 

@@ -271,7 +271,7 @@ def write_metrics_md(
         "# ECHOFRAME metrics",
         "",
         f"Generated: {datetime.now(timezone.utc).isoformat(timespec='seconds')}  ",
-        f"Dataset: `{DATASET_DIR.relative_to(ROOT)}` ({meta['pairs']} labeled pairs, "
+        f"Dataset: `{DATASET_DIR.relative_to(ROOT).as_posix()}` ({meta['pairs']} labeled pairs, "
         f"{meta['ground_truth_changes']} ground-truth changes, {meta['negatives']} unchanged-object negatives, "
         f"{meta['lighting_changes']} pairs with a lighting-tag change)  ",
         f"Perception artifacts: **{detector}** boxes + **{embedder}** embeddings, pinned per pair  ",
