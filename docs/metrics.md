@@ -1,6 +1,6 @@
 # ECHOFRAME metrics
 
-Generated: 2026-12-02T07:17:34+00:00  
+Generated: 2026-12-02T07:19:44+00:00  
 Dataset: `data/labeled_pairs` (22 labeled pairs, 42 ground-truth changes, 57 unchanged-object negatives, 12 pairs with a lighting-tag change)  
 Perception artifacts: **onnx** boxes + **dinov2_vits14_onnx** embeddings, pinned per pair  
 Command: `make eval` (equivalently `pytest tests/test_metrics.py -q`)
@@ -58,5 +58,5 @@ Command: `make eval` (equivalently `pytest tests/test_metrics.py -q`)
 
 - A prediction is a true positive when its class and label match a ground-truth change and the relevant bbox IoU is at least 0.30. Moved events may match on the destination or source bbox.
 - **FPR** is event-level: `FP / (FP + TN)`, where TN is the number of objects that are present unchanged in both snapshots (the negative comparisons). It answers: *when nothing changed, how often does ECHOFRAME raise a false alarm?*
-- Lighting tags are derived from LAB luma and color cast. Every pair is rendered with independent exposure/white-balance/JPEG noise; several pairs intentionally differ in lighting only.
+- Lighting tags are derived from LAB luma and color cast. Every pair is rendered with independent exposure/white-balance/JPEG noise; two pairs (10 and 21) intentionally differ in lighting only.
 - The benchmark pins real YOLO11n detections and real DINOv2 ViT-S/14 embeddings into `detections.json`. It does not do pixel differencing. Regenerate artifacts with `python scripts/generate_labeled_pairs.py --pairs 22 --seed 7 --force`.

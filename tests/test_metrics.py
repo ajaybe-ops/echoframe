@@ -327,7 +327,7 @@ def write_metrics_md(
         "unchanged in both snapshots (the negative comparisons). It answers: *when nothing changed, how often "
         "does ECHOFRAME raise a false alarm?*",
         "- Lighting tags are derived from LAB luma and color cast. Every pair is rendered with independent "
-        "exposure/white-balance/JPEG noise; several pairs intentionally differ in lighting only.",
+        "exposure/white-balance/JPEG noise; two pairs (10 and 21) intentionally differ in lighting only.",
         "- The benchmark pins real YOLO11n detections and real DINOv2 ViT-S/14 embeddings into "
         "`detections.json`. It does not do pixel differencing. Regenerate artifacts with "
         "`python scripts/generate_labeled_pairs.py --pairs 22 --seed 7 --force`.",
